@@ -1,9 +1,2 @@
-# Ignore VS Code specific files
 build
-mx.scratch
-.settings
-.vscode
-
-# Ignore specific CubeMX generated drivers
-Drivers/CMSIS
-Drivers/STM32F4xx_HAL_Driver
+!.settings
