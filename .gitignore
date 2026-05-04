@@ -1,2 +1,19 @@
-build
-!.settings
+# Ignore build output folders
+/Debug/
+/Release/
+/build/
+
+# Ignore STM32CubeIDE metadata caches
+/.settings/
+/.metadata/
+/.project
+/.cproject
+
+# Ignore vendor drivers
+/Drivers/CMSIS
+/Drivers/STM32*
+/Drivers/BSP
+
+# Ignore OS-specific files
+.DS_Store
+Thumbs.db
